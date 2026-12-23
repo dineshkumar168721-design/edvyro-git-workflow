@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Git Workflow and Branching - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="#1364d8" fill-rule="evenodd" d="M2.75 12a4.25 4.25 0 0 1 6.8-3.4a.75.75 0 1 0 .901-1.2A5.75 5.75 0 1 0 7 17.75c.784 0 1.464-.143 2.064-.435s1.079-.714 1.489-1.215c.66-.804 1.196-1.894 1.776-3.074l.339-.689a.755.755 0 0 0-.339-1.008a.745.745 0 0 0-1.003.337l-.366.743c-.584 1.183-1.027 2.082-1.567 2.74c-.307.375-.624.64-.986.817s-.81.284-1.407.284A4.25 4.25 0 0 1 2.75 12" clip-rule="evenodd"/><path fill="#1364d8" d="M12.67 12.335a.755.755 0 0 0-.34-1.006a.746.746 0 0 0-.975.284q.162-.323.316-.639c.58-1.18 1.117-2.27 1.776-3.074c.41-.501.89-.923 1.49-1.215S16.217 6.25 17 6.25a5.75 5.75 0 1 1-3.45 10.35a.75.75 0 0 1 .9-1.2A4.25 4.25 0 1 0 17 7.75c-.596 0-1.045.107-1.406.284c-.363.176-.68.442-.987.816c-.54.66-.983 1.558-1.567 2.741q-.174.355-.369.744z" opacity=".5"/></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">DevOps &middot; Task 1</div>
+<h1>Git Workflow and Branching</h1>
+<p>Set up a team-style Git workflow on a small project with branches, pull requests, reviews and a clean history.</p>
+<div class="chips"><span>Beginner-friendly</span><span>3–4 hours</span><span>26 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>Run a small repository the way a team does. Banyan Court Canteen wants a token queue app; before any app code, the repository needs its working habits: a protected <code>main</code>, branches named by purpose, pull requests that explain themselves, real reviews, a merge conflict handled calmly, and a release with notes.</p><p>You start from <code>repo-starter/</code> (the canteen's information page) and a backlog of six small changes. <code>tools/conflict-lab.mjs</code> sets up a merge conflict safely, and <code>tools/check-repo.mjs</code> reads your repository (and GitHub, with <code>--online</code>) and says what is still missing. The same repository grows into the app, the pipeline and the deployment in Tasks 2 to 4.</p><p>Never put a password, token or key in a commit, a pull request or a screenshot; GitHub keeps history for ever. Sign in with Git Credential Manager or gh auth login, and blur email addresses in screenshots if you prefer.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>repo-starter/README.md</code></td><td>The README to start from: four sections for you to write as you work.</td></tr><tr><td><code>repo-starter/.gitignore</code></td><td>Keeps dependencies, test output, .env files and editor files out of git.</td></tr><tr><td><code>repo-starter/public/index.html</code></td><td>The canteen&#x27;s information page (it has a typo for backlog item 2).</td></tr><tr><td><code>repo-starter/public/styles.css</code></td><td>The page styles, with the colours in variables (backlog item 4 adds dark mode).</td></tr><tr><td><code>repo-starter/config/queue.json</code></td><td>Queue settings. The conflict practice changes averageServiceSeconds.</td></tr><tr><td><code>backlog.md</code></td><td>Six small changes, one branch and one pull request each, then the conflict and the release.</td></tr><tr><td><code>guides/git-in-one-page.md</code></td><td>Set-up, starting the repository, the commands you will use, safe undo, and what Git messages mean.</td></tr><tr><td><code>guides/github-flow.md</code></td><td>The loop for every change, branch names, which merge button, and working alone.</td></tr><tr><td><code>guides/protect-main.md</code></td><td>Create the ruleset on main, test it with a refused push, and check it.</td></tr><tr><td><code>guides/pull-requests-and-reviews.md</code></td><td>Writing a pull request, reviewing one (weak and useful comments), answering a review.</td></tr><tr><td><code>guides/merge-conflicts.md</code></td><td>Make a conflict with the lab, resolve it on GitHub or your computer, check it, write the story.</td></tr><tr><td><code>guides/releases-and-tags.md</code></td><td>Version numbers, the changelog, tagging and publishing v0.1.0 with notes.</td></tr><tr><td><code>guides/commit-messages.md</code></td><td>Five rules, before-and-after examples, and how to fix a message.</td></tr><tr><td><code>templates/pull_request_template.md</code></td><td>Copy to .github/pull_request_template.md (backlog item 1).</td></tr><tr><td><code>templates/CONTRIBUTING.md</code></td><td>The team&#x27;s agreement: branches, commits, pull requests, reviews, releases.</td></tr><tr><td><code>templates/CHANGELOG.md</code></td><td>A changelog to start (Keep a Changelog layout).</td></tr><tr><td><code>templates/release-notes.md</code></td><td>The human part of the release notes, above the generated list.</td></tr><tr><td><code>examples/library-hours-README.md</code></td><td>A finished README for a different project, with a conflict story.</td></tr><tr><td><code>examples/example-pull-request.md</code></td><td>A finished pull request with its review and answers.</td></tr><tr><td><code>examples/example-release-notes.md</code></td><td>Finished release notes for a different project.</td></tr><tr><td><code>tools/check-repo.mjs</code></td><td>Checks your repository: README, branches, pull requests, the conflict, the tag, secrets; --online asks GitHub too.</td></tr><tr><td><code>tools/conflict-lab.mjs</code></td><td>Makes two branches that clash on one line, safely, for the conflict practice. Never pushes.</td></tr><tr><td><code>diagrams/github-flow.svg</code></td><td>The whole workflow on one page: branches, pull requests, the conflict and the release.</td></tr><tr><td><code>git-workflow-record.xlsx</code></td><td>Set-up, pull requests, the conflict, the release, commit rewrites, checker lines and a summary.</td></tr><tr><td><code>how-to-submit.md</code></td><td>The one link you submit and what the reviewer looks for.</td></tr><tr><td><code>checklist.md</code></td><td>Tick these off before you submit.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Read <code>guides/git-in-one-page.md</code>, set Git up, and push <code>repo-starter/</code> to a new public repository.</li><li>Protect main (<code>guides/protect-main.md</code>) and prove it with a refused push.</li><li>Work through <code>backlog.md</code>: one branch and one reviewed pull request per item (<code>guides/github-flow.md</code>).</li><li>Run <code>tools/conflict-lab.mjs</code> and resolve the conflict (<code>guides/merge-conflicts.md</code>).</li><li>Publish v0.1.0 with notes, fill in <code>git-workflow-record.xlsx</code>, and run <code>tools/check-repo.mjs --online</code>.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Create a repository with a README, a .gitignore file and a protected main branch.</li><li>Make at least three feature branches, open pull requests with clear descriptions and merge them after review.</li><li>Create a merge conflict on purpose, resolve it and explain the steps in the README.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Main protected, and every change after the first commit arrived through a pull request.</li><li>Pull request descriptions a stranger could review from, and reviews that say what was checked.</li><li>A conflict resolved on purpose, explained in plain words in the README.</li><li>Commit messages that say what and why.</li><li>A release whose notes a canteen manager would understand.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Committing straight to main before the ruleset exists, then forgetting to protect it.</li><li>Pull requests whose description is the empty template.</li><li>Squash-merging the conflict practice, which hides the commit where the conflict was resolved.</li><li>Approvals set to 1 with no collaborator, so nothing can ever be merged.</li><li>A token or password pasted into a remote address or a file.</li></ul>
+<h2>Free tools that work for this task</h2><p>Git 2.38 or newer, A GitHub account, Node.js 22 or newer (for the two tools), A browser and a text editor (VS Code is fine).</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> Public GitHub repository showing the branches, merged pull requests and README notes.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/devops-task-1.html">https://edvyro.in/datasets/task-kits/devops-task-1.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>

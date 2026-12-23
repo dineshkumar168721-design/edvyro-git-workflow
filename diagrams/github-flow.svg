@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1150 620" width="1150" height="620" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<title>GitHub flow: every change reaches main through a pull request</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0e7490"/></marker></defs>
+<rect width="1150" height="620" fill="#ffffff"/>
+<text x="30" y="34" font-size="20" font-weight="700" fill="#1e1b4b">GitHub flow: every change reaches main through a pull request</text>
+<text x="30" y="56" font-size="13" fill="#475569">Branch, commit, push, open a pull request, review, merge, delete the branch. The conflict practice and the release use the same loop.</text>
+<polyline points="60,330 1100,330" fill="none" stroke="#1e1b4b" stroke-width="5" stroke-linejoin="round"/>
+<text x="1100" y="316" font-size="14" fill="#1e1b4b" text-anchor="end" font-weight="700">main</text>
+<polyline points="120,330 160,240 290,240 330,330" fill="none" stroke="#0e7490" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="195" cy="240" r="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<circle cx="255" cy="240" r="8" fill="#ffffff" stroke="#0e7490" stroke-width="3"/>
+<text x="165" y="228" font-size="12.5" fill="#0e7490" text-anchor="start" font-weight="700">fix/tuesday-typo</text>
+<polyline points="250,330 290,425 430,425 470,330" fill="none" stroke="#6d28d9" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="325" cy="425" r="8" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="390" cy="425" r="8" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<text x="292" y="452" font-size="12.5" fill="#6d28d9" text-anchor="start" font-weight="700">feature/closing-notice</text>
+<polyline points="540,330 580,210 660,210 700,330" fill="none" stroke="#c2410c" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="620" cy="210" r="8" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="583" y="197" font-size="12.5" fill="#c2410c" text-anchor="start" font-weight="700">lab/faster-counter (75 s)</text>
+<polyline points="540,330 580,450 800,450 840,330" fill="none" stroke="#b91c1c" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="620" cy="450" r="8" fill="#ffffff" stroke="#b91c1c" stroke-width="3"/>
+<text x="590" y="440" font-size="12.5" fill="#b91c1c" text-anchor="start" font-weight="700">lab/slower-counter (120 s)</text>
+<polyline points="700,338 772,444" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="757" y="395" font-size="12" fill="#475569" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4">merge main in</text>
+<circle cx="780" cy="450" r="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+<rect x="735" y="462" width="154.8" height="20" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-width="1.3"/><text x="812.4" y="476" font-size="11" font-weight="700" fill="#b91c1c" text-anchor="middle">conflict resolved here</text>
+<circle cx="90" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="330" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="470" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="540" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="700" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="840" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="905" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<circle cx="960" cy="330" r="8" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="3"/>
+<rect x="178" y="262" width="103.60000000000001" height="20" rx="4" fill="#ffffff" stroke="#0e7490" stroke-width="1.3"/><text x="229.8" y="276" font-size="11" font-weight="700" fill="#0e7490" text-anchor="middle">PR #2 reviewed</text>
+<rect x="318" y="372" width="103.60000000000001" height="20" rx="4" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3"/><text x="369.8" y="386" font-size="11" font-weight="700" fill="#6d28d9" text-anchor="middle">PR #3 reviewed</text>
+<rect x="598" y="262" width="46.0" height="20" rx="4" fill="#ffffff" stroke="#c2410c" stroke-width="1.3"/><text x="621.0" y="276" font-size="11" font-weight="700" fill="#c2410c" text-anchor="middle">PR #7</text>
+<rect x="850" y="398" width="46.0" height="20" rx="4" fill="#ffffff" stroke="#b91c1c" stroke-width="1.3"/><text x="873.0" y="412" font-size="11" font-weight="700" fill="#b91c1c" text-anchor="middle">PR #8</text>
+<text x="90" y="360" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400">first commit</text>
+<text x="905" y="360" font-size="11.5" fill="#334155" text-anchor="middle" font-weight="400">CHANGELOG</text>
+<rect x="934" y="286" width="52.400000000000006" height="20" rx="4" fill="#ffffff" stroke="#15803d" stroke-width="1.3"/><text x="960.2" y="300" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle">v0.1.0</text>
+<text x="960" y="276" font-size="11.5" fill="#15803d" text-anchor="middle" font-weight="600">tag + release notes</text>
+<rect x="60" y="380" width="186.8" height="20" rx="4" fill="#ffffff" stroke="#1e1b4b" stroke-width="1.3"/><text x="153.4" y="394" font-size="11" font-weight="700" fill="#1e1b4b" text-anchor="middle">ruleset: pull requests only</text>
+<rect x="60" y="406" width="180.4" height="20" rx="4" fill="#ffffff" stroke="#1e1b4b" stroke-width="1.3"/><text x="150.2" y="420" font-size="11" font-weight="700" fill="#1e1b4b" text-anchor="middle">no force push, no deletion</text>
+<rect x="30" y="505" width="1090" height="72" rx="14" fill="#f5f7ff" stroke="#c7d2fe" stroke-width="1.6"/>
+<text x="44" y="526" font-size="13" font-weight="600" fill="#475569">The loop for every change</text>
+<rect x="46" y="538" width="129.2" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="110.6" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">1 branch from main</text>
+<rect x="185.2" y="538" width="65.2" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="217.79999999999998" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">2 commit</text>
+<rect x="260.4" y="538" width="52.400000000000006" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="286.59999999999997" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">3 push</text>
+<rect x="322.79999999999995" y="538" width="148.4" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="396.99999999999994" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">4 open a pull request</text>
+<rect x="481.19999999999993" y="538" width="135.60000000000002" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="549.0" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">5 review and answer</text>
+<rect x="626.8" y="538" width="154.8" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="704.1999999999999" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">6 merge (merge commit)</text>
+<rect x="791.5999999999999" y="538" width="135.60000000000002" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="859.3999999999999" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">7 delete the branch</text>
+<rect x="937.1999999999999" y="538" width="84.4" height="20" rx="4" fill="#ffffff" stroke="#3730a3" stroke-width="1.3"/><text x="979.4" y="552" font-size="11" font-weight="700" fill="#3730a3" text-anchor="middle">8 pull main</text>
+<text x="30" y="604" font-size="12" fill="#64748b">EdVyro project pack. Fictional example for practice.</text>
+</svg>
